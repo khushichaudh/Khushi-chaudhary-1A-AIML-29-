@@ -1,0 +1,144 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #eaf2f8;
+    text-align: center;
+    padding: 20px;
+}
+
+h1 {
+    color: #243b55;
+    margin-bottom: 25px;
+}
+
+.game-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 35px;
+    flex-wrap: wrap;
+}
+
+#board {
+    display: grid;
+    grid-template-columns: repeat(10, 48px);
+    grid-template-rows: repeat(10, 48px);
+    border: 4px solid #243b55;
+    box-shadow: 0 5px 15px #aaa;
+}
+
+.cell {
+    width: 48px;
+    height: 48px;
+    border: 1px solid #999;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    font-size: 11px;
+    position: relative;
+    font-weight: bold;
+}
+
+.cell:nth-child(even) {
+    background-color: #d5f5e3;
+}
+
+.cell:nth-child(odd) {
+    background-color: #fcf3cf;
+}
+
+.marker {
+    font-size: 17px;
+}
+
+.tokens {
+    display: flex;
+    gap: 3px;
+    font-size: 15px;
+}
+
+.game-controls {
+    background: white;
+    padding: 25px;
+    width: 240px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px #bbb;
+}
+
+.game-controls h2 {
+    color: #243b55;
+    margin-bottom: 15px;
+}
+
+#turn {
+    font-weight: bold;
+    margin-bottom: 12px;
+}
+
+#dice {
+    font-size: 55px;
+    margin: 15px;
+}
+
+button {
+    background: #2563eb;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 6px;
+    cursor: pointer;
+    margin: 8px;
+    font-size: 15px;
+}
+
+button:hover {
+    background: #1d4ed8;
+}
+
+#message {
+    margin: 15px 0;
+    font-size: 14px;
+    color: #333;
+}
+
+.players {
+    text-align: left;
+    margin-top: 15px;
+    line-height: 2;
+}
+
+.reset {
+    background: #dc2626;
+}
+
+.reset:hover {
+    background: #b91c1c;
+}
+
+@media (max-width: 600px) {
+    #board {
+        grid-template-columns: repeat(10, 32px);
+        grid-template-rows: repeat(10, 32px);
+    }
+
+    .cell {
+        width: 32px;
+        height: 32px;
+        font-size: 9px;
+    }
+
+    .marker {
+        font-size: 12px;
+    }
+
+    .tokens {
+        font-size: 11px;
+    }
+}

@@ -1,0 +1,49 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Users Page</title>
+</head>
+<body>
+
+    <h1>Users Management</h1>
+
+    <h2>Add New User</h2>
+
+    <form action="/users" method="POST">
+
+        <input type="text"
+               name="name"
+               placeholder="Enter name"
+               required>
+
+        <br><br>
+
+        <input type="email"
+               name="email"
+               placeholder="Enter email"
+               required>
+
+        <br><br>
+
+        <button type="submit">Add User</button>
+
+    </form>
+
+    <h2>All Users</h2>
+
+    <% users.forEach(function(user) { %>
+
+        <p>
+            Name: <%= user.name %> <br>
+            Email: <%= user.email %>
+        </p>
+
+        <hr>
+
+    <% }); %>
+
+    <a href="/">Go Home</a>
+
+</body>
+</html>
